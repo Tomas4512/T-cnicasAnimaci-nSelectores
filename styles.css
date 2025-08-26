@@ -1,0 +1,26 @@
+p::first-letter{
+    font-size: 40px;
+    color:rgb(185, 9, 9);
+}
+
+div > p {
+    font-weight: bold;
+    color: blueviolet;
+    padding-left: 10px;
+}
+
+button{
+    background-color: rgb(174, 109, 204);
+}
+
+button:hover{
+    background-color: brown;
+}
+
+a[target]{
+    color: blue;
+}
+
+a[target=_blank]{
+    color: rgb(255, 0, 0);
+}
